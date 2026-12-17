@@ -1,6 +1,6 @@
 # Northern Virginia Traveling Salesperson Problem
 ## Data Summary
-Data was sourced from NBER's [“City Distance Database - Place Distance Database"](https://www.nber.org/research/data/city-distance-database-place-distance-database), using the 100-mile file and places designated in the 2010 census.
+Data was sourced from NBER's [“City Distance Database - Place Distance Database"](https://www.nber.org/research/data/city-distance-database-place-distance-database), using the 100-mile file and places designated in the 2010 census. This dataset contained 344607 records of city connections, all of which contained distances between 2 cities where city distances were under 100 miles.
 
 ## Cities Chosen
 There were 10 cities chosen, all of which were from Northern Virginia and had significance as places to see on a road trip. These cities were Fairfax, Arlington, Lorton, Mount Vernon, Alexandria, Chantilly, Manassas, Leesburg, Fredericksburg, and Front Royal.

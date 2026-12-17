@@ -21,6 +21,12 @@
 - IBM Data Science Certification
 
 ### Projects
+
+#### [Modeling Extreme Commutes](https://mathiasgetaneh.github.io/ModelingExtremeCommutes) (August - December 2026)
+- Obtained a dataset with 3,000,000 records per year for 19 separate years
+- Build a Generalized Pareto Distribution to model most extreme commutes in specific cities over time
+- Created a presentation regarding trends in most extreme commutes over time in cities
+
 #### [Building Additions in Fairfax County](https://mathiasgetaneh.github.io/BuildingAdditions) (April - May 2026)
 - Cleaned a dataset with 344607 records using R
 - Built a Random Forest Model to classify building additions using R and ranger package
