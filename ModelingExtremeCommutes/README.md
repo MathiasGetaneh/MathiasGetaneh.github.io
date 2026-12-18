@@ -1,40 +1,75 @@
-# Northern Virginia Traveling Salesperson Problem
+# Modeling Extreme Commutes
 ## Data Summary
-Data was sourced from NBER's [“City Distance Database - Place Distance Database"](https://www.nber.org/research/data/city-distance-database-place-distance-database), using the 100-mile file and places designated in the 2010 census. This dataset contained 344607 records of city connections, all of which contained distances between 2 cities where city distances were under 100 miles.
+ The data was sourced from the American Community Survey, also known as the ACS, from 2005-2019 and 2021-2024. This dataset contained approximately 3 million records per year. 
 
 ## Cities Chosen
-There were 10 cities chosen, all of which were from Northern Virginia and had significance as places to see on a road trip. These cities were Fairfax, Arlington, Lorton, Mount Vernon, Alexandria, Chantilly, Manassas, Leesburg, Fredericksburg, and Front Royal.
+This dataset had limited location specificity, due to privacy concerns. The ACS only goes down to the county level, and each county had to have at least 100,000 people to be read as its own county instead of merged with other counties for privacy reasons. As such, there were a limited number of cities available for selection due to most cities in the US not being independent cities, and therefore being hard to distinguish from the county. There were 5 cities chosen.
 
-The cities placed on a map of Northern Virginia are shown below.
+The cities placed on a map of the United States are shown below.
+- New York City, NY
+- Philadelphia, PA
+- Washington, DC
+- Denver, CO
+- San Francisco, CA
 
-![image](/NorthernVirginiaTSP/images/cities.png)
+![image](/ModelingExtremeCommutes/images/usMap.png)
 
-The distances between each city is shown in the following distance matrix.
-
-![image](/NorthernVirginiaTSP/images/TSPDistanceMatrix.png)
 
 ## Methodology
-Data was collected in a CSV format. Data was turned into a distance matrix for specific cities using R. Using MATLAB, the traveling salesperson was solved using the distance matrix to find the optimal route. Note that for this problem, the starting city was chosen to be Fairfax.
-
-Visualizations of the best path were created using Folium in Python.
+Data was sourced from the US Census Bureau API, which contained data from the ACS, and saved in a CSV format using R. Data was modeled using the Generalized Pareto Distribution and the eva package to find the theoretical maximum commute in minutes. Theoretical maximums were found for the overall commuter population, drivers, and public transit users. These were then plotted on a yearly basis for each city.
 
 ## Findings
-The optimal route, when starting and ending in Fairfax, was found to be in the following order.
-- Arlington, VA
-- Alexandria, VA
-- Mount Vernon, VA
-- Lorton, VA
-- Fredericksburg, VA
-- Manassas, VA
-- Front Royal, VA
-- Leesburg, VA
-- Chantilly, VA
-- Fairfax, VA
+There was a large dropoff around 2008-2010, likely due to the Great Recession causing changes in people's transit habits. There was generally an increase in maximum commute times in the late 2010s, which correlated to news of population growth along with underinvestment in infrastructure across US Cities. The dropoff in 2021 correlates to the pandemic lockdowns reducing extreme commutes among wealthier workers, who were more likely to transit to remote work.
 
-This leads to a distance of 190.921 miles to traverse all cities. A visualization of the path is below.
+![image](/ModelingExtremeCommutes/images/US.png)
 
-![image](/NorthernVirginiaTSP/images/TSP.png)
+![image](/ModelingExtremeCommutes/images/USCars.png)
 
-[See the Code](https://github.com/MathiasGetaneh/MathiasGetaneh.github.io/tree/main/NorthernVirginiaTSP)
+![image](/ModelingExtremeCommutes/images/USPublicTransit.png)
+
+Pictures for specific cities are available below.
+
+NYC: 
+
+![image](/ModelingExtremeCommutes/images/NYC.png)
+
+![image](/ModelingExtremeCommutes/images/NYCCars.png)
+
+![image](/ModelingExtremeCommutes/images/NYCPublicTransit.png)
+
+Philadelphia:
+
+![image](/ModelingExtremeCommutes/images/Philadelphia.png)
+
+![image](/ModelingExtremeCommutes/images/PhiladelphiaCars.png)
+
+![image](/ModelingExtremeCommutes/images/PhiladelphiaPublicTransit.png)
+
+DC:
+
+![image](/ModelingExtremeCommutes/images/DC.png)
+
+![image](/ModelingExtremeCommutes/images/DCCars.png)
+
+![image](/ModelingExtremeCommutes/images/DCPublicTransit.png)
+
+Denver:
+
+![image](/ModelingExtremeCommutes/images/Denver.png)
+
+![image](/ModelingExtremeCommutes/images/DenverCars.png)
+
+![image](/ModelingExtremeCommutes/images/DenverPublicTransit.png)
+
+San Francisco:
+
+![image](/ModelingExtremeCommutes/images/San_Francisco.png)
+
+![image](/ModelingExtremeCommutes/images/San_FranciscoCars.png)
+
+![image](/ModelingExtremeCommutes/images/San_FranciscoPublicTransit.png)
+
+
+[See the Code](https://github.com/MathiasGetaneh/MathiasGetaneh.github.io/tree/main/ModelingExtremeCommutes)
 
 [Back to Home](https://mathiasgetaneh.github.io/)
