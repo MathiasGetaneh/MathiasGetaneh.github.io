@@ -21,10 +21,15 @@
 - IBM Data Science Certification
 
 ### Projects
+#### [Fairfax County Property Taxes](https://mathiasgetaneh.github.io/FairfaxCountyPropertyTaxes) (May - December 2026)
+- Combined multiple datasets containing information on Property Taxes for 370,144 parcels in Fairfax County
+- Calculated property taxes paid for each parcel in Fairfax County
+- Aggregated information to find total property taxes paid and average property tax paid per acre for each city in Fairfax County
+- Created maps displaying property taxes paid in Fairfax County by City, with totals and average per acre
 
 #### [Modeling Extreme Commutes](https://mathiasgetaneh.github.io/ModelingExtremeCommutes) (August - December 2026)
 - Obtained a dataset with 3,000,000 records per year for 19 separate years
-- Build a Generalized Pareto Distribution to model most extreme commutes in specific cities over time
+- Built multiple models using Generalized Pareto Distribution to find most extreme commutes in specific cities per year
 - Created a presentation regarding trends in most extreme commutes over time in cities
 
 #### [Building Additions in Fairfax County](https://mathiasgetaneh.github.io/BuildingAdditions) (April - May 2026)
