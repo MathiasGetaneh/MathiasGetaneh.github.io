@@ -79,6 +79,6 @@ A modified drop only recording severe drops was also made. Note that severe drop
 
 It appears that most falls in the Housing Price Index occurred between 1980 and 1990. Another period where the Housing Price Index significantly decreases is the later end of the 2000s, when the 2007-10 Subprime Mortgage Crisis occurred. 
 
-[See the Code](https://github.com/MathiasGetaneh/MathiasGetaneh.github.io/tree/main/HPIPercentiles)
+[See the Code](https://github.com/MathiasGetaneh/HPIPercentiles)
 
 [Back to Home](https://mathiasgetaneh.github.io/)

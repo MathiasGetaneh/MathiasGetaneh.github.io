@@ -70,6 +70,6 @@ San Francisco:
 ![image](/ModelingExtremeCommutes/images/San_FranciscoPublicTransit.png)
 
 
-[See the Code](https://github.com/MathiasGetaneh/MathiasGetaneh.github.io/tree/main/ModelingExtremeCommutes)
+[See the Code](https://github.com/MathiasGetaneh/ModelingExtremeCommutes)
 
 [Back to Home](https://mathiasgetaneh.github.io/)

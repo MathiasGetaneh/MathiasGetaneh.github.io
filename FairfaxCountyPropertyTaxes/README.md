@@ -49,6 +49,6 @@ The maps depicting Zip Codes are below, and show both the total property taxes p
 
 As can be seen here, the places that paid the most in property taxes were places such as Mclean or Alexandria. However, the place that paid the most per acre was Merrifield, which contains places such as the Mosaic District, while the highest payers such as Mclean and Alexandria both paid far less per acre. Due to the tax rates being very similar, this likely means that locations such as Mclean and Alexandria are underutilized economically due to their low tax revenue per acre. This may be addressed in the future by Fairfax County by attempted redevelopment plans to make these locations bigger economic hubs, increasing property values and the taxes by extension. It could also be the case that there is a large number of residential single-family homes and/or low-value commercial properties in the area, and few high-value and dense commercial properties, which would lower overall property taxes.
 
-[See the Code](https://github.com/MathiasGetaneh/MathiasGetaneh.github.io/tree/main/FairfaxCountyPropertyTaxes)
+[See the Code](https://github.com/MathiasGetaneh/FairfaxCountyPropertyTaxes)
 
 [Back to Home](https://mathiasgetaneh.github.io/)
